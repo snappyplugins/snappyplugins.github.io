@@ -1,0 +1,34 @@
+---
+layout: default
+---
+{% assign words = content | number_of_words %}{% assign minutes = words | divided_by: 220 | plus: 1 %}
+<article class="wrap narrow post" itemscope itemtype="https://schema.org/BlogPosting">
+  <header class="post-head">
+    {% if page.category_label %}<p class="eyebrow">{{ page.category_label }}</p>{% endif %}
+    <h1 itemprop="headline">{{ page.title }}</h1>
+    {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: '%-d %B %Y' }}</time><span aria-hidden="true">·</span>{{ minutes }} min read</p>
+  </header>
+  {% if page.key_facts %}
+  <aside class="facts" aria-label="Key figures">
+    {% for f in page.key_facts %}<div class="fact"><span class="fact-value">{{ f.value }}</span><span class="fact-label">{{ f.label }}</span></div>{% endfor %}
+  </aside>
+  {% endif %}
+  <div class="prose" itemprop="articleBody">
+{{ content }}
+  </div>
+  {% if page.tool_url %}
+  <aside class="cta">
+    <div>
+      <p class="cta-title">{{ page.cta_title | default: 'Run this yourself' }}</p>
+      <p class="cta-text">{{ page.cta_text }}</p>
+    </div>
+    <a class="button" href="{{ page.tool_url }}">{{ page.cta_button | default: 'Open the example' }}</a>
+  </aside>
+  {% endif %}
+  {% if page.disclosure %}<p class="disclosure">{{ page.disclosure }}</p>{% endif %}
+  <nav class="post-nav" aria-label="More articles">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><span>Previous</span>{{ page.previous.title }}</a>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span>Next</span>{{ page.next.title }}</a>{% endif %}
+  </nav>
+</article>

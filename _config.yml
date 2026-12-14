@@ -1,16 +1,31 @@
-title: Snappy Tools
-description: Practical guides to getting public web data (business leads, company registers, property, research papers) with ready-to-run tools, plus weekly data snapshots.
+title: Snappy
+tagline: Public web data, explained with real numbers
+description: Practical guides and data snapshots on getting public business, company, property and research data, with ready-to-run tools on Apify.
 url: https://snappyplugins.github.io
 baseurl: ""
-author: Snappy Tools
-theme: minima
+lang: en
+author:
+  name: Snappy
+logo: /assets/img/logo.png
+image: /assets/img/social.png
+social:
+  name: Snappy
+  links:
+    - https://apify.com/snappytools
+apify_profile: https://apify.com/snappytools
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
-minima:
-  social_links: []
-header_pages:
-  - about.md
-  - tools.md
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
 permalink: /:year/:month/:title/
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

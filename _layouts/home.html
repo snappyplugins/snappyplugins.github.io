@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap narrow">
+    <p class="eyebrow">Snappy journal</p>
+    <h1>{{ page.heading | default: site.tagline }}</h1>
+    <p class="lede">{{ page.intro }}</p>
+  </div>
+</section>
+<section class="wrap narrow">
+  <h2 class="section-title">Latest articles</h2>
+  <ol class="post-list">
+    {% for post in site.posts %}
+    {% assign words = post.content | number_of_words %}{% assign minutes = words | divided_by: 220 | plus: 1 %}
+    <li class="post-item">
+      <p class="meta">{% if post.category_label %}<span class="tag">{{ post.category_label }}</span>{% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %B %Y' }}</time><span aria-hidden="true">·</span>{{ minutes }} min read</p>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      {% if post.description %}<p class="excerpt">{{ post.description }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</section>

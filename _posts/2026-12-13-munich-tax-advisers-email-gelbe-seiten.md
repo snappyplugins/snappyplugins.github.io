@@ -1,44 +1,77 @@
 ---
-layout: post
-title: "How many Munich tax advisers list an email? A Gelbe Seiten snapshot (December 2026)"
-description: "We pulled 150 tax advisers in Munich from Gelbe Seiten: 71% list an email and 91% a website. Here's the data and how to build the same lead list in a minute."
+title: "Tax advisers in Munich: how many list an email on Gelbe Seiten?"
+description: "We pulled 150 Munich tax advisers (Steuerberater) from Gelbe Seiten. 71% list an email and 91% a website. Here's what that means for building a B2B lead list in Germany."
 date: 2026-12-13 12:00:00 +0000
-tags: [gelbe-seiten, lead-generation, germany, data-snapshot]
+category_label: Data snapshot
+tags: [gelbe-seiten, b2b-leads, germany, steuerberater]
+key_facts:
+  - { value: "2,109", label: "tax advisers listed in Munich" }
+  - { value: "71%", label: "list an email address" }
+  - { value: "91%", label: "have a website" }
+  - { value: "7%", label: "have customer ratings" }
+tool_url: https://apify.com/snappytools/gelbe-seiten-business-scraper/examples/get-tax-advisers-and-lawyers-in-munich-with-email
+cta_title: Build this list for your trade and city
+cta_text: The same setup, ready to run. Change the trade and cities, then download as Excel or CSV.
+cta_button: Open the example
+disclosure: "Figures come from a run of the Gelbe Seiten tool on 13 December 2026. Article drafted with AI assistance and checked against that data. Gelbe Seiten is a trademark of its owners; Snappy is not affiliated with them."
 ---
 
-If you sell to German professional firms (accounting software, IT support, office services, recruiting), Gelbe Seiten is still the most complete public directory of who is where. The question is always the same: how many of them can you actually reach?
+If you sell to German professional firms, such as accounting software, IT support, office services or recruitment, you probably start with the same question: how many of the firms in my target area can I actually reach, and how?
 
-We ran the [Gelbe Seiten Scraper](https://apify.com/snappytools/gelbe-seiten-business-scraper) on **13 December 2026** for *Steuerberater* (tax advisers) in **München**, with business details turned on, and looked at the first 150 results.
+Gelbe Seiten is still the most complete public directory of German businesses by trade and location. To see what a typical B2B list looks like, we took one common segment, *Steuerberater* (tax advisers) in **München**, and looked at the first 150 listings in detail.
 
-## What we found
+## What a Munich tax adviser listing contains
 
-| | Tax advisers | Share |
+| Contact detail | Firms | Share |
 | --- | --- | --- |
-| Listed on Gelbe Seiten for Munich | 2,109 | |
-| In our sample | 150 | 100% |
-| With a phone number | 150 | 100% |
-| With a website | 136 | 91% |
-| With an email address | 106 | **71%** |
-| With customer ratings | 11 | 7% |
+| Phone number | 150 | 100% |
+| Website | 136 | 91% |
+| Email address | 106 | 71% |
+| Customer ratings | 11 | 7% |
 
-Three things stand out:
+Gelbe Seiten lists **2,109 tax advisers** for Munich in total. In our sample of 150:
 
-- **Email coverage is high for a professional service.** Seven in ten firms publish an email on their Gelbe Seiten page, and 86% of those are a general office address such as `info@` or `kanzlei@` rather than a named person.
-- **Almost everyone has a website** (91%), so the remaining firms can usually be reached through their own site. The scraper's *Find emails on company websites* option checks those sites for an address.
-- **Ratings are rare.** Only 11 of 150 had customer reviews, so ratings are a weak signal for this trade. Filter on email or website instead.
+- **Seven in ten publish an email.** Most of these, 86%, are a general office address such as `info@` or `kanzlei@` rather than a named person. For first contact that is usually the right address anyway: it reaches whoever handles new enquiries.
+- **Nine in ten have a website.** Firms without an email on Gelbe Seiten can usually be reached through their own site, and German websites must name a contact address in their *Impressum*.
+- **Ratings are rare.** Only 11 firms had customer reviews. For this profession, ratings say little about size or quality, so they are a poor filter. Email or website availability is more useful.
 
-## How to get the same list
+## What this means if you're building a lead list
 
-1. Open the ready-made example: [Get tax advisers & lawyers in Munich with email](https://apify.com/snappytools/gelbe-seiten-business-scraper/examples/get-tax-advisers-and-lawyers-in-munich-with-email), and click **Try for free**.
-2. Change the search term and city to the trade and places you want, for example *Elektriker* in *Köln, Bonn*. Several terms and cities work in one run.
-3. Turn on **Only businesses with an email** if you only want firms you can email, or **Find emails on company websites** to fill the gaps.
-4. Start it. Twenty businesses take about 20 seconds; the full Munich list of 2,000+ takes longer and costs about $2 per 1,000 businesses.
-5. Download the result as Excel or CSV, or send it to Google Sheets.
+For professional services in a large German city, you can expect a reachable list: almost every firm has a phone number, and most have an email address. The practical work is in narrowing the list, not in finding contact details.
 
-## A note on using the data
+Useful ways to narrow it:
 
-These are business listings that firms publish themselves. In Germany, the rules on unsolicited advertising (UWG §7) are strict: cold email generally needs prior consent, even to businesses, while a well-targeted phone call or letter to a business is treated more leniently. Use the list for research, mailings and calls that fit those rules, and keep records of where the data came from.
+- **By district or postcode**, if you serve part of the city in person.
+- **By related trades.** Tax advisers often work alongside *Wirtschaftsprüfer* (auditors) and *Rechtsanwälte* (lawyers), and one list can cover all three.
+- **By contact channel.** If your outreach is by phone or letter, every firm qualifies; if you need a website to qualify a lead first, filter on that.
 
----
+## How to reproduce this
 
-*This post was written with the help of AI from a real run of the tool on the date above; the numbers come from that run. Gelbe Seiten is a trademark of its owners; this site isn't affiliated with them.*
+The example linked below is the exact setup we used. To adapt it:
+
+1. Change the search term and city to your own, for example *Elektriker* in *Köln* and *Bonn*. Several trades and cities work in one run, and duplicates are removed.
+2. Turn on **Only businesses with an email** if you only want firms you can email, or **Find emails on company websites** to look up addresses for firms that don't list one.
+3. Run it, then download the result as Excel or CSV, or send it to Google Sheets.
+
+Twenty businesses take about 20 seconds. A full city list of around 2,000 businesses costs about $4, at $2 per 1,000.
+
+## Using German business data responsibly
+
+These are listings that firms publish themselves, but German rules on unsolicited advertising are strict. Under §7 of the UWG, cold email to businesses generally needs prior consent. A relevant phone call or a letter to a business is treated more leniently. Use the list for research, letters and calls that fit those rules, and keep a record of where each contact came from.
+
+## Frequently asked questions
+
+<details>
+<summary>Is it legal to collect business listings from Gelbe Seiten?</summary>
+<p>The listings are public business information that firms publish themselves. How you use them is what matters: in Germany, follow the UWG rules on advertising and the GDPR when contacting individuals.</p>
+</details>
+
+<details>
+<summary>How current is the data?</summary>
+<p>Each run reads Gelbe Seiten live, so the list reflects the directory on the day you run it. Schedule it monthly to catch new and closed businesses.</p>
+</details>
+
+<details>
+<summary>Can I get more than one trade or city at once?</summary>
+<p>Yes. Enter several search terms and several cities; the tool runs every combination and removes businesses that appear more than once.</p>
+</details>
