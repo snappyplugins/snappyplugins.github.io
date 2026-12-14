@@ -3,6 +3,8 @@ title: "New IT companies in Manchester: 129 registered in 30 days"
 description: "Companies House data from 13 November to 12 December 2026: 129 new software and IT companies registered in Manchester, by activity and postcode, and how to track new companies in your own niche."
 date: 2026-12-13 12:30:00 +0000
 category_label: Data snapshot
+actor: companies-house-uk-scraper
+topic: companies-house
 tags: [companies-house, uk, new-companies, manchester]
 key_facts:
   - { value: "129", label: "new IT companies in 30 days" }

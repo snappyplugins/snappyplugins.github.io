@@ -3,6 +3,8 @@ title: "Tax advisers in Munich: how many list an email on Gelbe Seiten?"
 description: "We pulled 150 Munich tax advisers (Steuerberater) from Gelbe Seiten. 71% list an email and 91% a website. Here's what that means for building a B2B lead list in Germany."
 date: 2026-12-13 12:00:00 +0000
 category_label: Data snapshot
+actor: gelbe-seiten-business-scraper
+topic: gelbe-seiten
 tags: [gelbe-seiten, b2b-leads, germany, steuerberater]
 key_facts:
   - { value: "2,109", label: "tax advisers listed in Munich" }

@@ -9,6 +9,17 @@ layout: default
     {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
     <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: '%-d %B %Y' }}</time><span aria-hidden="true">·</span>{{ minutes }} min read</p>
   </header>
+  {% if page.actor and site.data.actors[page.actor] %}{% assign a = site.data.actors[page.actor] %}
+  <a class="tool-ref" href="https://apify.com/snappytools/{{ page.actor }}">
+    <img src="{{ '/assets/img/actors/' | append: page.actor | append: '.png' | relative_url }}" alt="" width="44" height="44" loading="eager">
+    <span class="tool-ref-body">
+      <span class="tool-ref-kicker">Data in this article from</span>
+      <span class="tool-ref-name">{{ a.name }}</span>
+      <span class="tool-ref-summary">{{ a.summary }}</span>
+    </span>
+    <span class="tool-ref-link">View on Apify <span aria-hidden="true">→</span></span>
+  </a>
+  {% endif %}
   {% if page.key_facts %}
   <aside class="facts" aria-label="Key figures">
     {% for f in page.key_facts %}<div class="fact"><span class="fact-value">{{ f.value }}</span><span class="fact-label">{{ f.label }}</span></div>{% endfor %}

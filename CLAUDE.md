@@ -56,6 +56,7 @@ title: "…"
 description: "…"
 date: YYYY-MM-DD 09:00:00 +0000
 topic: <topic key from the table>
+actor: <Actor name from the table, e.g. gelbe-seiten-business-scraper>   # shows the tool card under the date
 category_label: Data snapshot        # or "Guide" for a how-to without a fresh dataset
 tags: [ … 3–5 lowercase tags … ]
 key_facts:                            # exactly 4, short; values straight from the data
@@ -74,6 +75,7 @@ disclosure: "Figures come from a run of the <tool> on <date>. Article drafted wi
 
 ## 4. Publish
 
-- Commit only the new post (plus any new image under `assets/img/`) to `main`; message `Weekly post: <title>`, ending with the session's attribution lines. Never change layouts, CSS or other posts in the weekly run.
+- The `actor:` must have an entry in `_data/actors.yml` and an icon at `assets/img/actors/<actor>.png`. If it doesn't, add both: name and a one-sentence summary (plain, no marketing words), and the Actor's `pictureUrl` from `GET https://api.apify.com/v2/acts/snappytools~<actor>` resized to 128×128 PNG.
+- Commit only the new post (plus any new image under `assets/img/` and a new `_data/actors.yml` entry) to `main`; message `Weekly post: <title>`, ending with the session's attribution lines. Never change layouts, CSS or other posts in the weekly run.
 - Push, wait for https://snappyplugins.github.io/<permalink> to return 200 (up to ~5 minutes), and fetch it once to confirm the title renders.
 - Report back in one short message: the title, the link, the run's cost, and anything that went wrong.
