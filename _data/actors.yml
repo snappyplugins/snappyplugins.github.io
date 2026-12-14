@@ -2,39 +2,52 @@
 gelbe-seiten-business-scraper:
   name: Gelbe Seiten Scraper
   summary: German businesses by trade and city, with email, phone, website and opening hours.
+  group: leads
 companies-house-uk-scraper:
   name: Companies House Scraper
   summary: New and existing UK companies by industry and area, with directors and owners.
+  group: leads
 willhaben-scraper:
   name: Willhaben Scraper
   summary: Austrian cars, property and classifieds, with dealer and agent contacts.
+  group: listings
 pubmed-article-search:
   name: PubMed Scraper
   summary: Biomedical articles with authors, affiliations and corresponding-author emails.
+  group: research
 smart-sitemap-article-extractor:
   name: Sitemap Article Extractor
   summary: The latest articles from any news site or blog, as clean text and Markdown.
+  group: content
 otodom-scraper:
   name: Otodom Scraper
   summary: Polish flats and houses for sale or rent, with price per m², area and location.
+  group: listings
 openalex-works-monitor:
   name: OpenAlex Scraper
   summary: Scholarly works across all fields, with citations, institutions and open-access links.
+  group: research
 otomoto-car-listings-scraper:
   name: Otomoto Scraper
   summary: Polish car listings with price, year, mileage, specs and dealer.
+  group: listings
 arxiv-paper-monitor:
   name: arXiv Scraper
   summary: New preprints by topic, category or author, with abstracts and PDF links.
+  group: research
 krs-poland-company-scraper:
   name: KRS Poland Company Scraper
   summary: Polish company register records with NIP, REGON, capital and board members.
+  group: leads
 html-to-markdown-converter:
   name: HTML to Markdown Converter
   summary: Any web page as clean Markdown for AI and search, also as an instant API.
+  group: content
 marktplaats-scraper:
   name: Marktplaats Scraper
   summary: Dutch classifieds with price, attributes, location and photos.
+  group: listings
 sec-edgar-filings-monitor:
   name: SEC EDGAR Scraper
   summary: US company filings and insider trades from SEC EDGAR.
+  group: leads

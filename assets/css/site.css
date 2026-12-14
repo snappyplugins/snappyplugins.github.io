@@ -128,12 +128,12 @@ h1 { font-size: clamp(1.875rem, 1.4rem + 2vw, 2.625rem); margin: 0 0 1rem; }
 .post-nav .next { text-align: right; grid-column: 2; }
 
 /* Tools page */
-.tool-group + .tool-group { margin-top: 2.5rem; }
-.tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin-top: 1rem; }
-.tool-card { display: block; padding: 1.125rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--ink-2); transition: border-color .15s; }
-.tool-card:hover { border-color: var(--brand); }
-.tool-card strong { display: block; color: var(--ink); margin-bottom: .25rem; }
-.tool-card span { font-size: .9375rem; color: var(--muted); line-height: 1.5; }
+.tool-group { margin-top: 2.5rem; }
+.tool-group h2 { font-size: .8125rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0 0 .875rem; }
+.tool-list { display: grid; gap: .75rem; }
+.tool-list .tool-ref { margin: 0; }
+@media (max-width: 640px) { .tool-list .tool-ref { flex-wrap: nowrap; } .tool-list .tool-ref-link { display: none; } }
+.tools-all { margin-top: 2.5rem; color: var(--muted); font-size: .9375rem; }
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; font-size: .875rem; color: var(--muted); }
