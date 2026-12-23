@@ -27,6 +27,14 @@ openalex-works-monitor:
   name: OpenAlex Scraper
   summary: Scholarly works across all fields, with citations, institutions and open-access links.
   group: research
+fotocasa-property-scraper:
+  name: Fotocasa Scraper
+  summary: Spanish homes for sale or rent by town, with price per m² and estate agency contacts.
+  group: listings
+habitaclia-property-scraper:
+  name: Habitaclia Scraper
+  summary: Homes in Barcelona, Catalonia and the rest of Spain, with agency email and phone.
+  group: listings
 otomoto-car-listings-scraper:
   name: Otomoto Scraper
   summary: Polish car listings with price, year, mileage, specs and dealer.
